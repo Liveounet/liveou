@@ -1,0 +1,33 @@
+name: Problem / Problema
+description: Something did not work as expected
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post channel passwords, Premium codes or pairing codes. Issues are public. You can write in any language."
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options: ["Liveou Player", "Liveou Broadcast", "Browser (liveou.net)", "WordPress plugin"]
+    validations: {required: true}
+  - type: input
+    id: device
+    attributes:
+      label: Device, system and app version
+      placeholder: "Samsung A54, Android 14, Liveou Broadcast 1.0.1"
+    validations: {required: true}
+  - type: dropdown
+    id: way
+    attributes:
+      label: Way of streaming
+      options: ["Local network", "Internet, automatic opening", "Internet, forwarded port", "Free tunnel", "liveou.net", "I don't know"]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and what you expected
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce

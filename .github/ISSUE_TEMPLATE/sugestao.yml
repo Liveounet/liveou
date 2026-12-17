@@ -1,0 +1,13 @@
+name: Suggestion / Sugestão
+description: An idea for Liveou
+labels: ["suggestion"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+    validations: {required: true}
+  - type: textarea
+    id: use
+    attributes:
+      label: In what situation it would help

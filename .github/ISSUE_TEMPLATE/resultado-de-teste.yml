@@ -1,0 +1,33 @@
+name: Test result / Resultado de teste
+description: Tell us how Liveou behaved in a real situation
+labels: ["test result"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not post channel passwords, Premium codes or pairing codes. Issues are public. You can write in any language."
+  - type: dropdown
+    id: way
+    attributes:
+      label: Way of streaming
+      options: ["Local network", "Internet, automatic opening", "Internet, forwarded port", "Free tunnel", "liveou.net"]
+    validations: {required: true}
+  - type: input
+    id: streamer
+    attributes:
+      label: Device that was streaming
+      placeholder: "Windows 11 laptop, USB camera"
+  - type: input
+    id: viewers
+    attributes:
+      label: How many people were watching (approximately)
+  - type: input
+    id: networks
+    attributes:
+      label: Viewers' networks
+      placeholder: "Home Wi-Fi, 4G, church Wi-Fi"
+  - type: textarea
+    id: result
+    attributes:
+      label: How it went
+      description: "Time to start, delay, stalls, length of the stream"
+    validations: {required: true}
