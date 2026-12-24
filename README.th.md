@@ -9,6 +9,9 @@
 - เว็บไซต์: https://liveou.net
 - ความช่วยเหลือ: https://liveou.net/help
 - ปลั๊กอิน WordPress: https://liveou.net/wordpress
+- [ถ่ายทอดสดการนมัสการด้วยโทรศัพท์ที่คุณมีอยู่แล้ว](https://liveou.net/go/church-th.html)
+- [สร้างช่องถ่ายทอดสดของคุณเองในไม่กี่นาที](https://liveou.net/go/channel-th.html)
+- [เปิดช่องแล้วรับชมได้ทุกที่ที่คุณอยู่](https://liveou.net/go/watch-th.html)
 
 ## สิ่งที่คุณทำได้
 

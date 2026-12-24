@@ -9,6 +9,9 @@ Repositori ini berisi panduan penggunaan dan program uji Liveou. Tidak ada kode 
 - Situs: https://liveou.net
 - Bantuan: https://liveou.net/help
 - Plugin WordPress: https://liveou.net/wordpress
+- [Siarkan ibadah dengan ponsel yang sudah Anda miliki](https://liveou.net/go/church-id.html)
+- [Buat kanal siaran langsung Anda dalam beberapa menit](https://liveou.net/go/channel-id.html)
+- [Buka kanal dan tonton di mana pun Anda berada](https://liveou.net/go/watch-id.html)
 
 ## Yang bisa Anda lakukan
 

@@ -9,6 +9,9 @@
 - 網站：https://liveou.net
 - 說明：https://liveou.net/help
 - WordPress 外掛：https://liveou.net/wordpress
+- [用手邊的手機，直播教會禮拜](https://liveou.net/go/church-zh-Hant.html)
+- [只要幾分鐘，開通自己的直播頻道](https://liveou.net/go/channel-zh-Hant.html)
+- [打開頻道，隨時隨地觀看](https://liveou.net/go/watch-zh-Hant.html)
 
 ## 你可以做什麼
 

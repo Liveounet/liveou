@@ -9,6 +9,9 @@
 - وب‌سایت: https://liveou.net
 - راهنما: https://liveou.net/help
 - افزونهٔ WordPress: https://liveou.net/wordpress
+- [مراسم کلیسا را با همین گوشی خودتان زنده پخش کنید](https://liveou.net/go/church-fa.html)
+- [در چند دقیقه کانال زندهٔ خودتان را بسازید](https://liveou.net/go/channel-fa.html)
+- [کانالی را باز کنید و هر جا هستید تماشا کنید](https://liveou.net/go/watch-fa.html)
 
 ## چه کارهایی می‌توانید بکنید
 

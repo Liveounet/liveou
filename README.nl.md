@@ -9,6 +9,9 @@ Deze repository bevat de handleidingen en het testprogramma van Liveou. Er staat
 - Website: https://liveou.net
 - Hulp: https://liveou.net/help
 - WordPress-plugin: https://liveou.net/wordpress
+- [Zend je kerkdienst uit met de telefoon die je al hebt](https://liveou.net/go/church-nl.html)
+- [Maak in een paar minuten je eigen livekanaal](https://liveou.net/go/channel-nl.html)
+- [Open een kanaal en kijk waar je ook bent](https://liveou.net/go/watch-nl.html)
 
 ## Wat je kunt doen
 

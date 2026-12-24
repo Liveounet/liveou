@@ -9,6 +9,9 @@ Este repositório reúne os guias de uso e o programa de testes do Liveou. Ele n
 - Site: https://liveou.net
 - Ajuda: https://liveou.net/help
 - Plugin para WordPress: https://liveou.net/wordpress
+- [Transmita o culto com o celular que você já tem](https://liveou.net/go/church-pt.html)
+- [Crie o seu canal ao vivo em poucos minutos](https://liveou.net/go/channel-pt.html)
+- [Abra um canal e assista onde você estiver](https://liveou.net/go/watch-pt.html)
 
 ## O que dá para fazer
 

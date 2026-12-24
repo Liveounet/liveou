@@ -9,6 +9,9 @@ Acest depozit adună ghidurile de utilizare și programul de testare Liveou. Nu 
 - Site: https://liveou.net
 - Ajutor: https://liveou.net/help
 - Plugin WordPress: https://liveou.net/wordpress
+- [Transmite slujba cu telefonul pe care îl ai deja](https://liveou.net/go/church-ro.html)
+- [Creează-ți propriul canal live în câteva minute](https://liveou.net/go/channel-ro.html)
+- [Deschide un canal și urmărește oriunde ai fi](https://liveou.net/go/watch-ro.html)
 
 ## Ce poți face
 

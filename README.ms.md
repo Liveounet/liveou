@@ -9,6 +9,9 @@ Repositori ini mengandungi panduan penggunaan dan program ujian Liveou. Tiada ko
 - Laman web: https://liveou.net
 - Bantuan: https://liveou.net/help
 - Pemalam WordPress: https://liveou.net/wordpress
+- [Siarkan ibadah gereja dengan telefon yang sudah anda miliki](https://liveou.net/go/church-ms.html)
+- [Cipta saluran langsung anda sendiri dalam beberapa minit](https://liveou.net/go/channel-ms.html)
+- [Buka saluran dan tonton di mana-mana sahaja](https://liveou.net/go/watch-ms.html)
 
 ## Apa yang anda boleh lakukan
 

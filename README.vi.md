@@ -9,6 +9,9 @@ Kho này chứa hướng dẫn sử dụng và chương trình thử nghiệm c�
 - Trang web: https://liveou.net
 - Trợ giúp: https://liveou.net/help
 - Plugin WordPress: https://liveou.net/wordpress
+- [Phát trực tiếp thánh lễ bằng chiếc điện thoại bạn đang có](https://liveou.net/go/church-vi.html)
+- [Tạo kênh trực tiếp của riêng bạn trong vài phút](https://liveou.net/go/channel-vi.html)
+- [Mở một kênh và xem ở bất cứ đâu](https://liveou.net/go/watch-vi.html)
 
 ## Bạn có thể làm gì
 

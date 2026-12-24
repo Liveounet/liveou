@@ -9,6 +9,9 @@
 - ویب سائٹ: https://liveou.net
 - مدد: https://liveou.net/help
 - WordPress پلگ اِن: https://liveou.net/wordpress
+- [چرچ کی عبادت اپنے ہی فون سے براہ راست نشر کریں](https://liveou.net/go/church-ur.html)
+- [چند منٹ میں اپنا لائیو چینل بنائیں](https://liveou.net/go/channel-ur.html)
+- [چینل کھولیں اور جہاں بھی ہوں دیکھیں](https://liveou.net/go/watch-ur.html)
 
 ## آپ کیا کر سکتے ہیں
 

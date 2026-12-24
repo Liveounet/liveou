@@ -9,6 +9,9 @@
 - 웹사이트: https://liveou.net
 - 도움말: https://liveou.net/help
 - WordPress 플러그인: https://liveou.net/wordpress
+- [지금 쓰는 휴대폰으로 예배를 생중계하세요](https://liveou.net/go/church-ko.html)
+- [몇 분 만에 나만의 라이브 채널을](https://liveou.net/go/channel-ko.html)
+- [채널을 열고 어디서든 시청하세요](https://liveou.net/go/watch-ko.html)
 
 ## 할 수 있는 것
 

@@ -9,6 +9,9 @@
 - Ιστότοπος: https://liveou.net
 - Βοήθεια: https://liveou.net/help
 - Πρόσθετο WordPress: https://liveou.net/wordpress
+- [Μεταδώστε τη Λειτουργία με το κινητό που ήδη έχετε](https://liveou.net/go/church-el.html)
+- [Φτιάξτε το δικό σας ζωντανό κανάλι σε λίγα λεπτά](https://liveou.net/go/channel-el.html)
+- [Ανοίξτε ένα κανάλι και δείτε το όπου κι αν είστε](https://liveou.net/go/watch-el.html)
 
 ## Τι μπορείτε να κάνετε
 

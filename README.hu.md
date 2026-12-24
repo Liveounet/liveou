@@ -9,6 +9,9 @@ Ez a tároló a Liveou használati útmutatóit és tesztprogramját tartalmazza
 - Weboldal: https://liveou.net
 - Súgó: https://liveou.net/help
 - WordPress-bővítmény: https://liveou.net/wordpress
+- [Közvetítsd az istentiszteletet a meglévő telefonoddal](https://liveou.net/go/church-hu.html)
+- [Hozd létre saját élő csatornádat percek alatt](https://liveou.net/go/channel-hu.html)
+- [Nyiss meg egy csatornát, és nézd, bárhol is vagy](https://liveou.net/go/watch-hu.html)
 
 ## Mit tehetsz
 

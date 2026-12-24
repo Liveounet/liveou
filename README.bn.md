@@ -9,6 +9,9 @@
 - ওয়েবসাইট: https://liveou.net
 - সাহায্য: https://liveou.net/help
 - WordPress প্লাগইন: https://liveou.net/wordpress
+- [হাতের ফোনটি দিয়েই গির্জার উপাসনা সরাসরি দেখান](https://liveou.net/go/church-bn.html)
+- [কয়েক মিনিটেই নিজের লাইভ চ্যানেল তৈরি করুন](https://liveou.net/go/channel-bn.html)
+- [চ্যানেল খুলুন আর যেখানেই থাকুন, দেখুন](https://liveou.net/go/watch-bn.html)
 
 ## আপনি কী করতে পারেন
 

@@ -9,6 +9,9 @@
 - אתר: https://liveou.net
 - עזרה: https://liveou.net/help
 - תוסף WordPress: https://liveou.net/wordpress
+- [שדרו את התפילה עם הטלפון שכבר יש לכם](https://liveou.net/go/church-he.html)
+- [פתחו ערוץ חי משלכם בתוך דקות](https://liveou.net/go/channel-he.html)
+- [פותחים ערוץ וצופים בכל מקום](https://liveou.net/go/watch-he.html)
 
 ## מה אפשר לעשות
 

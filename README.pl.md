@@ -9,6 +9,9 @@ To repozytorium zawiera poradniki i program testów Liveou. Nie ma w nim kodu: w
 - Strona: https://liveou.net
 - Pomoc: https://liveou.net/help
 - Wtyczka WordPress: https://liveou.net/wordpress
+- [Transmituj mszę lub nabożeństwo telefonem, który już masz](https://liveou.net/go/church-pl.html)
+- [Stwórz własny kanał na żywo w kilka minut](https://liveou.net/go/channel-pl.html)
+- [Otwórz kanał i oglądaj, gdziekolwiek jesteś](https://liveou.net/go/watch-pl.html)
 
 ## Co możesz zrobić
 

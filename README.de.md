@@ -9,6 +9,9 @@ Dieses Repository enthält die Anleitungen und das Testprogramm von Liveou. Es e
 - Website: https://liveou.net
 - Hilfe: https://liveou.net/help
 - WordPress-Plugin: https://liveou.net/wordpress
+- [Übertrage den Gottesdienst mit dem Handy, das du schon hast](https://liveou.net/go/church-de.html)
+- [Dein eigener Livekanal in wenigen Minuten](https://liveou.net/go/channel-de.html)
+- [Kanal öffnen und zuschauen, wo du gerade bist](https://liveou.net/go/watch-de.html)
 
 ## Was du tun kannst
 

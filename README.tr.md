@@ -9,6 +9,9 @@ Bu depo Liveou'nun kullanım kılavuzlarını ve test programını içerir. Kod 
 - Web sitesi: https://liveou.net
 - Yardım: https://liveou.net/help
 - WordPress eklentisi: https://liveou.net/wordpress
+- [Ayini elinizdeki telefonla canlı yayınlayın](https://liveou.net/go/church-tr.html)
+- [Kendi canlı kanalınızı birkaç dakikada kurun](https://liveou.net/go/channel-tr.html)
+- [Bir kanal açın, nerede olursanız olun izleyin](https://liveou.net/go/watch-tr.html)
 
 ## Neler yapabilirsiniz
 

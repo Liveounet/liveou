@@ -9,6 +9,9 @@ Tento repozitář obsahuje návody a testovací program Liveou. Neobsahuje kód:
 - Web: https://liveou.net
 - Nápověda: https://liveou.net/help
 - Plugin pro WordPress: https://liveou.net/wordpress
+- [Vysílejte bohoslužbu z telefonu, který už máte](https://liveou.net/go/church-cs.html)
+- [Vytvořte si vlastní živý kanál za pár minut](https://liveou.net/go/channel-cs.html)
+- [Otevřete kanál a sledujte, ať jste kdekoli](https://liveou.net/go/watch-cs.html)
 
 ## Co můžete dělat
 

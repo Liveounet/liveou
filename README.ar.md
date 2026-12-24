@@ -9,6 +9,9 @@
 - الموقع: https://liveou.net
 - المساعدة: https://liveou.net/help
 - إضافة WordPress: https://liveou.net/wordpress
+- [انقل صلاة الكنيسة مباشرةً بالهاتف الذي معك](https://liveou.net/go/church-ar.html)
+- [أنشئ قناتك المباشرة في دقائق](https://liveou.net/go/channel-ar.html)
+- [افتح قناة وشاهد أينما كنت](https://liveou.net/go/watch-ar.html)
 
 ## ما يمكنك فعله
 

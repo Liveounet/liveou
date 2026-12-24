@@ -9,6 +9,9 @@
 - Сайт: https://liveou.net
 - Помощь: https://liveou.net/help
 - Плагин для WordPress: https://liveou.net/wordpress
+- [Транслируйте богослужение с телефона, который у вас уже есть](https://liveou.net/go/church-ru.html)
+- [Создайте свой канал прямых эфиров за несколько минут](https://liveou.net/go/channel-ru.html)
+- [Откройте канал и смотрите, где бы вы ни были](https://liveou.net/go/watch-ru.html)
 
 ## Что можно делать
 

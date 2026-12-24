@@ -9,6 +9,9 @@ Nasa repository na ito ang mga gabay at ang programa ng pagsubok ng Liveou. Wala
 - Website: https://liveou.net
 - Tulong: https://liveou.net/help
 - WordPress plugin: https://liveou.net/wordpress
+- [I-broadcast ang misa o pagsamba gamit ang phone na mayroon ka na](https://liveou.net/go/church-fil.html)
+- [Gumawa ng sarili mong live channel sa ilang minuto](https://liveou.net/go/channel-fil.html)
+- [Magbukas ng channel at manood nasaan ka man](https://liveou.net/go/watch-fil.html)
 
 ## Ang magagawa mo
 

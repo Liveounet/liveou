@@ -9,6 +9,9 @@ Ce dépôt rassemble les guides d'utilisation et le programme de tests de Liveou
 - Site : https://liveou.net
 - Aide : https://liveou.net/help
 - Extension WordPress : https://liveou.net/wordpress
+- [Diffusez le culte avec le téléphone que vous avez déjà](https://liveou.net/go/church-fr.html)
+- [Créez votre chaîne en direct en quelques minutes](https://liveou.net/go/channel-fr.html)
+- [Ouvrez une chaîne et regardez où que vous soyez](https://liveou.net/go/watch-fr.html)
 
 ## Ce que vous pouvez faire
 

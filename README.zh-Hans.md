@@ -9,6 +9,9 @@
 - 网站：https://liveou.net
 - 帮助：https://liveou.net/help
 - WordPress 插件：https://liveou.net/wordpress
+- [用手头的手机，直播教会礼拜](https://liveou.net/go/church-zh-Hans.html)
+- [只要几分钟，开通自己的直播频道](https://liveou.net/go/channel-zh-Hans.html)
+- [打开频道，随时随地观看](https://liveou.net/go/watch-zh-Hans.html)
 
 ## 你可以做什么
 

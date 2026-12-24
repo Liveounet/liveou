@@ -9,6 +9,9 @@ Det här arkivet samlar Liveous användarguider och testprogram. Det innehåller
 - Webbplats: https://liveou.net
 - Hjälp: https://liveou.net/help
 - WordPress-tillägg: https://liveou.net/wordpress
+- [Sänd gudstjänsten med telefonen du redan har](https://liveou.net/go/church-sv.html)
+- [Skapa din egen livekanal på några minuter](https://liveou.net/go/channel-sv.html)
+- [Öppna en kanal och titta var du än är](https://liveou.net/go/watch-sv.html)
 
 ## Vad du kan göra
 

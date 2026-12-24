@@ -9,6 +9,9 @@
 - サイト: https://liveou.net
 - ヘルプ: https://liveou.net/help
 - WordPress プラグイン: https://liveou.net/wordpress
+- [お手持ちのスマホで礼拝をライブ配信](https://liveou.net/go/church-ja.html)
+- [自分のライブチャンネルを数分で](https://liveou.net/go/channel-ja.html)
+- [チャンネルを開いて、どこからでも視聴](https://liveou.net/go/watch-ja.html)
 
 ## できること
 

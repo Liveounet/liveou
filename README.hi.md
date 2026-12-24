@@ -9,6 +9,9 @@
 - वेबसाइट: https://liveou.net
 - मदद: https://liveou.net/help
 - WordPress प्लगइन: https://liveou.net/wordpress
+- [अपने ही फ़ोन से चर्च की आराधना लाइव दिखाएँ](https://liveou.net/go/church-hi.html)
+- [कुछ ही मिनटों में अपना लाइव चैनल बनाएँ](https://liveou.net/go/channel-hi.html)
+- [चैनल खोलें और जहाँ भी हों, वहीं देखें](https://liveou.net/go/watch-hi.html)
 
 ## आप क्या कर सकते हैं
 

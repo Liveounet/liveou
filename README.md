@@ -9,6 +9,9 @@ This repository holds the Liveou user guides and the testing program. It contain
 - Website: https://liveou.net
 - Help: https://liveou.net/help
 - WordPress plugin: https://liveou.net/wordpress
+- [Broadcast your service with the phone you already have](https://liveou.net/go/church-en.html)
+- [Create your own live channel in minutes](https://liveou.net/go/channel-en.html)
+- [Open a channel and watch wherever you are](https://liveou.net/go/watch-en.html)
 
 ## What you can do
 
